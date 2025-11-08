@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">ದುರಂತ ಶೀಲ್ಡ್</string>
+    
+    <!-- Common -->
+    <string name="app_language">ಅಪ್ಲಿಕೇಶನ್ ಭಾಷೆ</string>
+    <string name="select_language">ಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="delete">ಅಳಿಸಿ</string>
+    <string name="edit">ಸಂಪಾದಿಸಿ</string>
+    <string name="edit_profile">ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ</string>
+    <string name="role">ಪಾತ್ರ</string>
+    <string name="back">ಹಿಂದೆ</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್ಗಳು</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="about">ಬಗ್ಗೆ</string>
+    
+    <!-- Dashboard -->
+    <string name="disaster_shield">ದುರಂತ ಶೀಲ್ಡ್</string>
+    <string name="real_time_alerts">ನೈಜ-ಸಮಯ ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="no_alerts">ಈ ಸಮಯದಲ್ಲಿ ಯಾವುದೇ ಎಚ್ಚರಿಕೆಗಳಿಲ್ಲ</string>
+    <string name="mark_as_read">ಓದಿದಂತೆ ಗುರುತಿಸಿ</string>
+    <string name="new_label">ಹೊಸ</string>
+    <string name="emergency_contacts">ಅತ್ಯಾಹಿತ ಸಂಪರ್ಕಗಳು</string>
+    <string name="view_all">ಎಲ್ಲಾ ವೀಕ್ಷಿಸಿ</string>
+    <string name="nearby_safe_zones">ಹತ್ತಿರದ ಸುರಕ್ಷಿತ ವಲಯಗಳು</string>
+    <string name="view_map">ನಕ್ಷೆ ವೀಕ್ಷಿಸಿ</string>
+    <string name="no_safe_zones">ಯಾವುದೇ ಸುರಕ್ಷಿತ ವಲಯಗಳು ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="sos">SOS</string>
+    <string name="affected_zones">ಪ್ರಭಾವಿತ ವಲಯಗಳು</string>
+    <string name="view_affected_zones">ಪ್ರಭಾವಿತ ವಲಯಗಳು ವೀಕ್ಷಿಸಿ</string>
+    <string name="areas_to_avoid">ತಪ್ಪಿಸಬೇಕಾದ ಪ್ರದೇಶಗಳು - ದೂರವಿರಿ</string>
+    <string name="reports">ವರದಿಗಳು</string>
+    <string name="sync">ಸಿಂಕ್ ಮಾಡಿ</string>
+    <string name="quick_actions">ತ್ವರಿತ ಕ್ರಿಯೆಗಳು</string>
+    <string name="emergency_alerts">ಅತ್ಯಾಹಿತ\nಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="weather_alerts">ಹವಾಮಾನ\nಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="my_reports">ನನ್ನ\nವರದಿಗಳು</string>
+    <string name="volunteer_hub">ಸ್ವಯಂಸೇವಕ\nಹಬ್</string>
+    <string name="you_are_marked_safe">ನೀವು ಸುರಕ್ಷಿತರೆಂದು ಗುರುತಿಸಲಾಗಿದೆ</string>
+    <string name="tap_to_update_safety_status">ನಿಮ್ಮ ಸುರಕ್ಷತಾ ಸ್ಥಿತಿಯನ್ನು ನವೀಕರಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="no_emergency_contacts_added">ಯಾವುದೇ ಅತ್ಯಾಹಿತ ಸಂಪರ್ಕಗಳು ಸೇರಿಸಲಾಗಿಲ್ಲ</string>
+    <string name="no_safe_zones_nearby">ಹತ್ತಿರದಲ್ಲಿ ಯಾವುದೇ ಸುರಕ್ಷಿತ ವಲಯಗಳಿಲ್ಲ</string>
+    <string name="status_open">ಸ್ಥಿತಿ: ತೆರೆದಿದೆ</string>
+    <string name="capacity_label">ಸಾಮರ್ಥ್ಯ: %1$d/%2$d</string>
+    
+    <!-- Login -->
+    <string name="login">ಲಾಗ್ ಇನ್</string>
+    <string name="register">ನೋಂದಣಿ</string>
+    <string name="email">ಇಮೇಲ್</string>
+    <string name="password">ಪಾಸ್ವರ್ಡ್</string>
+    <string name="name">ಹೆಸರು</string>
+    <string name="default_admin_credentials">ಡೀಫಾಲ್ಟ್ ಆಡ್ಮಿನ್ ಕ್ರೆಡೆನ್ಷಿಯಲ್ಸ್</string>
+    <string name="username">ಬಳಕೆದಾರ ಹೆಸರು: admin</string>
+    <string name="pass">ಪಾಸ್ವರ್ಡ್: admin</string>
+    
+    <!-- Settings -->
+    <string name="dark_mode">ಡಾರ್ಕ್ ಮೋಡ್</string>
+    <string name="notifications">ಅಧಿಸೂಚನೆಗಳು</string>
+    <string name="version">ಸಂಸ್ಕರಣೆ 1.0.0</string>
+    <string name="app_description">ಸಮಗ್ರ ದುರಂತ ನಿರ್ವಹಣೆ ಪರಿಹಾರ</string>
+    
+    <!-- Map -->
+    <string name="safe_zones_map">ಸುರಕ್ಷಿತ ವಲಯಗಳ ನಕ್ಷೆ</string>
+    <string name="your_location">ನಿಮ್ಮ ಸ್ಥಳ</string>
+    <string name="nearest_safe_zone">ಹತ್ತಿರದ ಸುರಕ್ಷಿತ ವಲಯ</string>
+    <string name="capacity">ಸಾಮರ್ಥ್ಯ: %1$d/%2$d</string>
+    
+    <!-- Contacts -->
+    <string name="emergency_contacts_title">ಅತ್ಯಾಹಿತ ಸಂಪರ್ಕಗಳು</string>
+    <string name="add_contact">ಸಂಪರ್ಕ ಸೇರಿಸಿ</string>
+    <string name="contact_name">ಸಂಪರ್ಕ ಹೆಸರು</string>
+    <string name="phone_number">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="relationship">ಸಂಬಂಧ</string>
+    <string name="primary_contact">ಪ್ರಾಥಮಿಕ ಸಂಪರ್ಕ</string>
+    <string name="no_emergency_contacts">ಯಾವುದೇ ಅತ್ಯಾಹಿತ ಸಂಪರ್ಕಗಳಿಲ್ಲ</string>
+    <string name="call">ಕರೆ ಮಾಡಿ</string>
+    <string name="edit_contact">ಸಂಪರ್ಕ ಸಂಪಾದಿಸಿ</string>
+    
+    <!-- Profile -->
+    <string name="user_profile">ಬಳಕೆದಾರ ಪ್ರೊಫೈಲ್</string>
+    <string name="user_information">ಬಳಕೆದಾರ ಮಾಹಿತಿ</string>
+    <string name="not_available">ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="phone">ಫೋನ್</string>
+    <string name="select_image_source">ಚಿತ್ರ ಮೂಲ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="change_profile_picture">ಪ್ರೊಫೈಲ್ ಚಿತ್ರ ಬದಲಾಯಿಸಿ</string>
+    <string name="camera">ಕ್ಯಾಮೆರಾ</string>
+    <string name="gallery">ಗ್ಯಾಲರಿ</string>
+    
+    <!-- SOS -->
+    <string name="emergency_alert">ಅತ್ಯಾಹಿತ ಎಚ್ಚರಿಕೆ</string>
+    <string name="sos_activated">SOS ಸಕ್ರಿಯಗೊಂಡಿದೆ</string>
+    <string name="location_shared">ಸ್ಥಳ ಹಂಚಲಾಗಿದೆ</string>
+    <string name="calling_emergency">ಅತ್ಯಾಹಿತ ಸಂಪರ್ಕಕ್ಕೆ ಕರೆ ಮಾಡಲಾಗುತ್ತಿದೆ</string>
+    <string name="back_to_dashboard">ಡ್ಯಾಶ್ಬೋರ್ಡ್ಗೆ ಹಿಂದಿರುಗಿ</string>
+    <string name="choose_emergency_service">ಕರೆ ಮಾಡಲು ಅತ್ಯಾಹಿತ ಸೇವೆ ಅಥವಾ ವೈಯಕ್ತಿಕ ಸಂಪರ್ಕವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="call_emergency">ಅತ್ಯಾಹಿತ ಕರೆ</string>
+    <string name="select_emergency_service">ಅತ್ಯಾಹಿತ ಸೇವೆ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="police">ಪೊಲೀಸ್</string>
+    <string name="ambulance">ಆಂಬ್ಯುಲೆನ್ಸ್</string>
+    <string name="personal_contact">ವೈಯಕ್ತಿಕ ಸಂಪರ್ಕ</string>
+    <string name="call_police">100 (ಪೊಲೀಸ್) ಕರೆ ಮಾಡಿ</string>
+    <string name="call_ambulance">102 (ಆಂಬ್ಯುಲೆನ್ಸ್) ಕರೆ ಮಾಡಿ</string>
+    <string name="call_your_contact">ನಿಮ್ಮ ಅತ್ಯಾಹಿತ ಸಂಪರ್ಕಕ್ಕೆ ಕರೆ ಮಾಡಿ</string>
+    <string name="select_personal_contact">ವೈಯಕ್ತಿಕ ಸಂಪರ್ಕ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="manage_contacts">ಸಂಪರ್ಕಗಳನ್ನು ನಿರ್ವಹಿಸಿ</string>
+    
+    <!-- Admin -->
+    <string name="admin_panel">ಆಡ್ಮಿನ್ ಪ್ಯಾನೆಲ್</string>
+    <string name="push_alert">ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸಿ</string>
+    <string name="manage_safe_zones">ಸುರಕ್ಷಿತ ವಲಯಗಳನ್ನು ನಿರ್ವಹಿಸಿ</string>
+    <string name="manage_resources">ಸಂಪನ್ಮೂಲಗಳನ್ನು ನಿರ್ವಹಿಸಿ</string>
+    <string name="victim_tracker">ಬಲಿಪಶು ಟ್ರ್ಯಾಕರ್</string>
+    <string name="title">ಶೀರ್ಷಿಕೆ</string>
+    <string name="message">ಸಂದೇಶ</string>
+    <string name="severity">ತೀವ್ರತೆ:</string>
+    <string name="add_safe_zone">ಸುರಕ್ಷಿತ ವಲಯ ಸೇರಿಸಿ</string>
+    <string name="add_resource">ಸಂಪನ್ಮೂಲ ಸೇರಿಸಿ</string>
+    
+    <!-- Affected Zones -->
+    <string name="affected_zones_title">ಪ್ರಭಾವಿತ ವಲಯಗಳು</string>
+    <string name="no_affected_zones">ಯಾವುದೇ ಪ್ರಭಾವಿತ ವಲಯಗಳು ವರದಿ ಮಾಡಲಾಗಿಲ್ಲ</string>
+    <string name="stay_away">ದೂರವಿರಿ</string>
+</resources>
+

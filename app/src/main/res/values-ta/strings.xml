@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">பேரழிவு கேடயம்</string>
+    
+    <!-- Common -->
+    <string name="app_language">பயன்பாட்டு மொழி</string>
+    <string name="select_language">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="save">சேமி</string>
+    <string name="delete">நீக்கு</string>
+    <string name="edit">திருத்து</string>
+    <string name="edit_profile">சுயவிவரத்தைத் திருத்து</string>
+    <string name="role">பாத்திரம்</string>
+    <string name="back">பின்</string>
+    <string name="settings">அமைப்புகள்</string>
+    <string name="profile">சுயவிவரம்</string>
+    <string name="logout">வெளியேறு</string>
+    <string name="about">பற்றி</string>
+    
+    <!-- Dashboard -->
+    <string name="disaster_shield">பேரழிவு கேடயம்</string>
+    <string name="real_time_alerts">நேரடி எச்சரிக்கைகள்</string>
+    <string name="no_alerts">இந்த நேரத்தில் எச்சரிக்கைகள் இல்லை</string>
+    <string name="mark_as_read">படித்ததாகக் குறிக்கவும்</string>
+    <string name="new_label">புதிய</string>
+    <string name="emergency_contacts">அவசரத் தொடர்புகள்</string>
+    <string name="view_all">அனைத்தையும் காண்க</string>
+    <string name="nearby_safe_zones">அருகிலுள்ள பாதுகாப்பு மண்டலங்கள்</string>
+    <string name="view_map">வரைபடத்தைக் காண்க</string>
+    <string name="no_safe_zones">பாதுகாப்பு மண்டலங்கள் எதுவும் இல்லை</string>
+    <string name="sos">SOS</string>
+    <string name="affected_zones">பாதிக்கப்பட்ட மண்டலங்கள்</string>
+    <string name="view_affected_zones">பாதிக்கப்பட்ட மண்டலங்களைக் காண்க</string>
+    <string name="areas_to_avoid">தவிர்க்க வேண்டிய பகுதிகள் - விலகி இருங்கள்</string>
+    <string name="reports">அறிக்கைகள்</string>
+    <string name="sync">ஒத்திசை</string>
+    <string name="quick_actions">விரைவு செயல்கள்</string>
+    <string name="emergency_alerts">அவசர\nஎச்சரிக்கைகள்</string>
+    <string name="weather_alerts">வானிலை\nஎச்சரிக்கைகள்</string>
+    <string name="my_reports">எனது\nஅறிக்கைகள்</string>
+    <string name="volunteer_hub">தன்னார்வ\nமையம்</string>
+    <string name="you_are_marked_safe">நீங்கள் பாதுகாப்பாகக் குறிக்கப்பட்டுள்ளீர்கள்</string>
+    <string name="tap_to_update_safety_status">உங்கள் பாதுகாப்பு நிலையைப் புதுப்பிக்க தட்டவும்</string>
+    <string name="no_emergency_contacts_added">அவசரத் தொடர்புகள் எதுவும் சேர்க்கப்படவில்லை</string>
+    <string name="no_safe_zones_nearby">அருகில் பாதுகாப்பு மண்டலங்கள் எதுவும் இல்லை</string>
+    <string name="status_open">நிலை: திறந்த</string>
+    <string name="capacity_label">திறன்: %1$d/%2$d</string>
+    
+    <!-- Login -->
+    <string name="login">உள்நுழை</string>
+    <string name="register">பதிவு</string>
+    <string name="email">மின்னஞ்சல்</string>
+    <string name="password">கடவுச்சொல்</string>
+    <string name="name">பெயர்</string>
+    <string name="default_admin_credentials">இயல்புநிலை நிர்வாகி சான்றுகள்</string>
+    <string name="username">பயனர்பெயர்: admin</string>
+    <string name="pass">கடவுச்சொல்: admin</string>
+    
+    <!-- Settings -->
+    <string name="dark_mode">இருண்ட பயன்முறை</string>
+    <string name="notifications">அறிவிப்புகள்</string>
+    <string name="version">பதிப்பு 1.0.0</string>
+    <string name="app_description">விரிவான பேரழிவு மேலாண்மை தீர்வு</string>
+    
+    <!-- Map -->
+    <string name="safe_zones_map">பாதுகாப்பு மண்டலங்களின் வரைபடம்</string>
+    <string name="your_location">உங்கள் இடம்</string>
+    <string name="nearest_safe_zone">அருகிலுள்ள பாதுகாப்பு மண்டலம்</string>
+    <string name="capacity">திறன்: %1$d/%2$d</string>
+    
+    <!-- Contacts -->
+    <string name="emergency_contacts_title">அவசரத் தொடர்புகள்</string>
+    <string name="add_contact">தொடர்பைச் சேர்</string>
+    <string name="contact_name">தொடர்பு பெயர்</string>
+    <string name="phone_number">தொலைபேசி எண்</string>
+    <string name="relationship">உறவு</string>
+    <string name="primary_contact">முதன்மைத் தொடர்பு</string>
+    <string name="no_emergency_contacts">அவசரத் தொடர்புகள் எதுவும் இல்லை</string>
+    <string name="call">அழை</string>
+    <string name="edit_contact">தொடர்பைத் திருத்து</string>
+    
+    <!-- Profile -->
+    <string name="user_profile">பயனர் சுயவிவரம்</string>
+    <string name="user_information">பயனர் தகவல்</string>
+    <string name="not_available">கிடைக்கவில்லை</string>
+    <string name="phone">தொலைபேசி</string>
+    <string name="select_image_source">பட மூலத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="change_profile_picture">சுயவிவரப் படத்தை மாற்று</string>
+    <string name="camera">கamerரா</string>
+    <string name="gallery">கேலரி</string>
+    
+    <!-- SOS -->
+    <string name="emergency_alert">அவசர எச்சரிக்கை</string>
+    <string name="sos_activated">SOS செயல்படுத்தப்பட்டது</string>
+    <string name="location_shared">இடம் பகிரப்பட்டது</string>
+    <string name="calling_emergency">அவசரத் தொடர்பை அழைக்கிறது</string>
+    <string name="back_to_dashboard">டாஷ்போர்டுக்குத் திரும்பு</string>
+    <string name="choose_emergency_service">அழைக்க அவசர சேவை அல்லது தனிப்பட்ட தொடர்பைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="call_emergency">அவசர அழைப்பு</string>
+    <string name="select_emergency_service">அவசர சேவையைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="police">காவல்துறை</string>
+    <string name="ambulance">ஆம்புலன்ஸ்</string>
+    <string name="personal_contact">தனிப்பட்ட தொடர்பு</string>
+    <string name="call_police">100 (காவல்துறை) அழை</string>
+    <string name="call_ambulance">102 (ஆம்புலன்ஸ்) அழை</string>
+    <string name="call_your_contact">உங்கள் அவசரத் தொடர்பை அழை</string>
+    <string name="select_personal_contact">தனிப்பட்ட தொடர்பைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="manage_contacts">தொடர்புகளை நிர்வகி</string>
+    
+    <!-- Admin -->
+    <string name="admin_panel">நிர்வாகி பேனல்</string>
+    <string name="push_alert">எச்சரிக்கையை அனுப்பு</string>
+    <string name="manage_safe_zones">பாதுகாப்பு மண்டலங்களை நிர்வகி</string>
+    <string name="manage_resources">வளங்களை நிர்வகி</string>
+    <string name="victim_tracker">பாதிக்கப்பட்டவர்கள் கண்காணிப்பு</string>
+    <string name="title">தலைப்பு</string>
+    <string name="message">செய்தி</string>
+    <string name="severity">தீவிரம்:</string>
+    <string name="add_safe_zone">பாதுகாப்பு மண்டலத்தைச் சேர்</string>
+    <string name="add_resource">வளத்தைச் சேர்</string>
+    
+    <!-- Affected Zones -->
+    <string name="affected_zones_title">பாதிக்கப்பட்ட மண்டலங்கள்</string>
+    <string name="no_affected_zones">பாதிக்கப்பட்ட மண்டலங்கள் எதுவும் அறிவிக்கப்படவில்லை</string>
+    <string name="stay_away">விலகி இருங்கள்</string>
+</resources>
+
